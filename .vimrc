@@ -1,6 +1,8 @@
 let mapleader = " "
 
-set guicursor=a:block
+let &t_SI = "\e[6 q"
+let &t_EI = "\e[2 q"
+autocmd VimEnter * silent !echo -ne "\e[2 q"
 
 set tabstop=4
 set shiftwidth=4
