@@ -1,5 +1,8 @@
 getantidote/use-omz
 ohmyzsh/ohmyzsh path:plugins/git
+ohmyzsh/ohmyzsh path:plugins/colored-man-pages
+ohmyzsh/ohmyzsh path:plugins/colorize
+ohmyzsh/ohmyzsh path:plugins/command-not-found
 
 mafredri/zsh-async
 sindresorhus/pure

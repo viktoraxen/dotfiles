@@ -10,6 +10,7 @@ function zvm_after_init() {
     export FZF_DEFAULT_COMMAND='fd --type f --hidden --exclude .git'
 }
 
+autoload -U colors && colors
 source ~/.zshrc.d/.antidote.zsh
 source ~/.zshrc.d/.zsh_alias.zsh
 
@@ -54,3 +55,6 @@ zstyle ':completion:*:kill:*' command 'ps -u $USER -o pid,%cpu,tty,cputime,cmd'
 zstyle ':completion:*' list-colors "${(s.:.)LS_COLORS}"
 zstyle ':completion:*:*:kill:*:processes' list-colors '=(#b) #([0-9]#)*=0=01;31'
 
+export NVM_DIR="$HOME/.nvm"
+[ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm
+[ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"  # This loads nvm bash_completion
