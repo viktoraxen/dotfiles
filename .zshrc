@@ -3,9 +3,6 @@ function zvm_config() {
 }
 
 function zvm_after_init() {
-    source /usr/share/doc/fzf/examples/key-bindings.zsh
-    source /usr/share/doc/fzf/examples/completion.zsh
-
     export FZF_DEFAULT_OPTS='--height 40% --layout=reverse'
     export FZF_DEFAULT_COMMAND='fd --type f --hidden --exclude .git'
 }
@@ -58,3 +55,5 @@ zstyle ':completion:*:*:kill:*:processes' list-colors '=(#b) #([0-9]#)*=0=01;31'
 export NVM_DIR="$HOME/.nvm"
 [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm
 [ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"  # This loads nvm bash_completion
+
+eval "$(zoxide init zsh)"
