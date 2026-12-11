@@ -13,7 +13,7 @@
 [delta]
 	line-numbers = true
 	diff-so-fancy = true
-	file-style = omit
+	; file-style = omit
 	hunk-header-style = omit
 	side-by-side = false
 	line-numbers-left-format = "{nm:>4} "

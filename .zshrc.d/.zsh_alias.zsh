@@ -13,6 +13,8 @@ alias cpprun='~/dev/cpp-template/run.sh'
 
 alias nvide='(nvim --headless --listen localhost:6666 &) && neovide.exe --server localhost:6666 &'
 
+alias cd='z'
+
 alias dotfiles='git --git-dir=$HOME/.dotfiles/ --work-tree=$HOME'
 
 # Git aliases (replaces ohmyzsh/git plugin)
