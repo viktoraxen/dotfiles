@@ -126,15 +126,14 @@ hl.config({
 
     touchpad = {
       natural_scroll = true,
+      clickfinger_behavior = false,
     },
   },
 })
 
-hl.gesture({
-  fingers = 3,
-  direction = "horizontal",
-  action = "workspace",
-})
+hl.gesture({ fingers = 3, direction = "horizontal", action = "workspace" })
+hl.gesture({ fingers = 3, direction = "up", action = "float", mode = "float" })
+hl.gesture({ fingers = 3, direction = "down", action = "float", mode = "tile" })
 
 -- Example per-device config
 -- See https://wiki.hypr.land/configuring/core/devices/ for more
