@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+
+target="kitty --class waybar_dropdown -e $*"
+
+if pgrep -fx "$target" >/dev/null; then
+  pkill -fx "$target"
+  exit 0
+fi
+
+pkill -f "^kitty --class waybar_dropdown "
+
+exec $target

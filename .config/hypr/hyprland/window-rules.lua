@@ -1,5 +1,5 @@
 local waybar_dropdown_w = 600
-local waybar_dropdown_h = 450
+local waybar_dropdown_h = 500
 
 hl.window_rule({
   name = "waybar_dropdown",

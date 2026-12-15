@@ -61,7 +61,7 @@
         "tooltip-format-connected": "{device_enumerate}",
         "tooltip-format-enumerate-connected": "{device_alias}",
 
-        "on-click": "kitty --class waybar_dropdown -e bluetui"
+        "on-click": "~/.local/bin/waybar-dropdown bluetui"
     },
     "network": {
         "format-wifi": "{icon}",
@@ -74,7 +74,7 @@
         "tooltip-format-ethernet": "{ifname} · {ipaddr}",
         "tooltip-format-disconnected": "Disconnected",
 
-        "on-click": "kitty --class waybar_dropdown -e impala"
+        "on-click": "~/.local/bin/waybar-dropdown impala"
     },
     "pulseaudio": {
         "format": "{icon}",
@@ -86,7 +86,7 @@
 
         "tooltip-format": "{volume}%",
 
-        "on-click": "kitty --class waybar_dropdown -e wiremix --tab output",
+        "on-click": "~/.local/bin/waybar-dropdown wiremix --tab output",
         "on-click-right":"wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle"
     }
 }
