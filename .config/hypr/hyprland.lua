@@ -43,6 +43,7 @@ require("hyprland.look")
 require("hyprland.keybinds")
 require("hyprland.startup")
 require("hyprland.env")
+require("hyprland.window-rules")
 
 -- Ref https://wiki.hypr.land/configuring/core/rules/workspace-rules/
 -- "Smart gaps" / "No gaps when only"
@@ -115,6 +116,9 @@ hl.config({
     kb_model = "",
     kb_options = "ctrl:nocaps",
     kb_rules = "",
+
+    repeat_delay = 200,
+    repeat_rate = 40,
 
     follow_mouse = 1,
 
