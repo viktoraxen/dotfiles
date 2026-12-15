@@ -9,6 +9,7 @@
     "modules-right": [
         "idle_inhibitor",
         "backlight",
+        "bluetooth",
         "network",
         "pulseaudio",
         "battery"
@@ -28,7 +29,8 @@
     },
     "backlight": {
         "format": "{icon}",
-        "format-icons": ["", "", "", "", "", "", "", "", ""]
+        "format-icons": ["", "", "", "", "", "", "", "", ""],
+        "tooltip-format": "Brightness"
     },
     "idle_inhibitor": {
         "format": "{icon}",
@@ -49,36 +51,43 @@
         "format-icons": ["󰂎", "󰁺", "󰁻", "󰁼", "󰁽", "󰁾", "󰁿", "󰂀", "󰂁", "󰂂", "󰁹"],
         "tooltip-format": "{time} {capacity}%"
     },
+    "bluetooth": {
+        "format-on": "󰂯",
+        "format-off": "󰂲",
+        "format-connected": "󰂱",
+
+        "tooltip-format-off": "Off",
+        "tooltip-format-on": "Disconnected",
+        "tooltip-format-connected": "{device_enumerate}",
+        "tooltip-format-enumerate-connected": "{device_alias}",
+
+        "on-click": "kitty --class float -e bluetui"
+    },
     "network": {
         "format-wifi": "{icon}",
         "format-ethernet": "",
         "format-disconnected": "󰖪",
         "format-icons": ["󰤯", "󰤟", "󰤢", "󰤥", "󰤨"],
+
         "tooltip-format": "{ifname} ({ipaddr})",
         "tooltip-format-wifi": "{essid} ({signalStrength}%) · {ipaddr}",
         "tooltip-format-ethernet": "{ifname} · {ipaddr}",
         "tooltip-format-disconnected": "Disconnected",
-        "on-click": "fastfetch"
+
+        "on-click": "kitty --class float -e impala"
     },
     "pulseaudio": {
-        // "scroll-step": 1, // %, can be a float
         "format": "{icon}",
-        "format-bluetooth": "{volume}% {icon} {format_source}",
-        "format-bluetooth-muted": " {icon} {format_source}",
-        "format-muted": "",
-        "format-source": "{volume}% ",
-        "format-source-muted": "",
         "format-icons": {
-            "headphone": "",
-            "hands-free": "",
-            "headset": "",
-            "phone": "",
-            "portable": "",
-            "car": "",
-            "default": ["", "", "",""]
+            "headphone": "󱡏",
+            "default": ["", "", "",""],
+            "default-muted": ""
         },
-        "on-click": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle",
-        "on-click-right":"pactl set-sink-mute 3 toggle"
+
+        "tooltip-format": "{volume}%",
+
+        "on-click": "kitty --class float -e wiremix --tab output",
+        "on-click-right":"wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle"
     }
 }
 
