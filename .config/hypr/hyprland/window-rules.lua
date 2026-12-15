@@ -1,6 +1,12 @@
+local waybar_dropdown_w = 600
+local waybar_dropdown_h = 450
+
 hl.window_rule({
-  name = floating,
+  name = "waybar_dropdown",
   match = {
-    class = "^float$",
+    class = "^waybar_dropdown$",
   },
+  float = true,
+  size = { waybar_dropdown_w, waybar_dropdown_h },
+  move = { "monitor_w", 0 },
 })
