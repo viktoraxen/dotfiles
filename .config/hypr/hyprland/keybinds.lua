@@ -1,45 +1,46 @@
 local gl = require("hyprland.globals")
-local mainMod = "SUPER"
+local sup = "SUPER"
 
 -- Example binds, see https://wiki.hypr.land/configuring/core/binds/ for more
-hl.bind(mainMod .. " + Q", hl.dsp.exec_cmd(gl.terminal))
-local closeWindowBind = hl.bind(mainMod .. " + C", hl.dsp.window.close())
+hl.bind(sup .. " + Q", hl.dsp.exec_cmd(gl.terminal))
+local closeWindowBind = hl.bind(sup .. " + C", hl.dsp.window.close())
 -- closeWindowBind:set_enabled(false)
 hl.bind(
-  mainMod .. " + M",
+  sup .. " + M",
   hl.dsp.exec_cmd("command -v hyprshutdown >/dev/null 2>&1 && hyprshutdown || hyprctl dispatch 'hl.dsp.exit()'")
 )
-hl.bind(mainMod .. " + E", hl.dsp.exec_cmd(gl.fileManager))
-hl.bind(mainMod .. " + V", hl.dsp.window.float({ action = "toggle" }))
-hl.bind(mainMod .. " + R", hl.dsp.exec_cmd(gl.menu))
-hl.bind(mainMod .. " + P", hl.dsp.window.pseudo())
-hl.bind(mainMod .. " + J", hl.dsp.layout("togglesplit")) -- dwindle only
+hl.bind(sup .. " + E", hl.dsp.exec_cmd(gl.fileManager))
+hl.bind(sup .. " + V", hl.dsp.window.float({ action = "toggle" }))
+hl.bind(sup .. " + R", hl.dsp.exec_cmd(gl.menu))
+hl.bind(sup .. " + P", hl.dsp.window.pseudo())
+hl.bind(sup .. " + J", hl.dsp.layout("togglesplit")) -- dwindle only
+hl.bind(sup .. " + L", hl.dsp.exec_cmd(gl.lock))
 
 -- Move focus with mainMod + arrow keys
-hl.bind(mainMod .. " + left", hl.dsp.focus({ direction = "left" }))
-hl.bind(mainMod .. " + right", hl.dsp.focus({ direction = "right" }))
-hl.bind(mainMod .. " + up", hl.dsp.focus({ direction = "up" }))
-hl.bind(mainMod .. " + down", hl.dsp.focus({ direction = "down" }))
+hl.bind(sup .. " + left", hl.dsp.focus({ direction = "left" }))
+hl.bind(sup .. " + right", hl.dsp.focus({ direction = "right" }))
+hl.bind(sup .. " + up", hl.dsp.focus({ direction = "up" }))
+hl.bind(sup .. " + down", hl.dsp.focus({ direction = "down" }))
 
 -- Switch workspaces with mainMod + [0-9]
 -- Move active window to a workspace with mainMod + SHIFT + [0-9]
 for i = 1, 10 do
   local key = i % 10 -- 10 maps to key 0
-  hl.bind(mainMod .. " + " .. key, hl.dsp.focus({ workspace = i }))
-  hl.bind(mainMod .. " + SHIFT + " .. key, hl.dsp.window.move({ workspace = i }))
+  hl.bind(sup .. " + " .. key, hl.dsp.focus({ workspace = i }))
+  hl.bind(sup .. " + SHIFT + " .. key, hl.dsp.window.move({ workspace = i }))
 end
 
 -- Example special workspace (scratchpad)
-hl.bind(mainMod .. " + S", hl.dsp.workspace.toggle_special("magic"))
-hl.bind(mainMod .. " + SHIFT + S", hl.dsp.window.move({ workspace = "special:magic" }))
+hl.bind(sup .. " + S", hl.dsp.workspace.toggle_special("magic"))
+hl.bind(sup .. " + SHIFT + S", hl.dsp.window.move({ workspace = "special:magic" }))
 
 -- Scroll through existing workspaces with mainMod + scroll
-hl.bind(mainMod .. " + mouse_down", hl.dsp.focus({ workspace = "e+1" }))
-hl.bind(mainMod .. " + mouse_up", hl.dsp.focus({ workspace = "e-1" }))
+hl.bind(sup .. " + mouse_down", hl.dsp.focus({ workspace = "e+1" }))
+hl.bind(sup .. " + mouse_up", hl.dsp.focus({ workspace = "e-1" }))
 
 -- Move/resize windows with mainMod + LMB/RMB and dragging
-hl.bind(mainMod .. " + mouse:272", hl.dsp.window.drag(), { mouse = true })
-hl.bind(mainMod .. " + mouse:273", hl.dsp.window.resize(), { mouse = true })
+hl.bind(sup .. " + mouse:272", hl.dsp.window.drag(), { mouse = true })
+hl.bind(sup .. " + mouse:273", hl.dsp.window.resize(), { mouse = true })
 
 -- Laptop multimedia keys for volume and LCD brightness
 hl.bind(
