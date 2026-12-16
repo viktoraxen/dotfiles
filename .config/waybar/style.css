@@ -9,6 +9,11 @@ window#waybar {
   background-color: rgba(0, 0, 0, 0.8);
 }
 
+tooltip {
+  border: none;
+  border-radius: 0px;
+}
+
 button {
   color: #ffffff;
   background-color: transparent;
@@ -59,6 +64,10 @@ button {
 
 #battery.critical:not(.charging) {
   color: #f38ba8;
+}
+
+#bluetooth.off {
+  opacity: 0.5;
 }
 
 #pulseaudio.muted {

@@ -22,7 +22,6 @@
     },
 
     "clock": {
-        "tooltip-format": "<big>{:%d. %B %Y}</big>\n<tt><small>{calendar}</small></tt>",
         "format-alt": "{:%d.%m.%y}",
         "on-click-right":"gnome-calendar",
         "on-click-middle":"gnome-clocks"
@@ -30,7 +29,7 @@
     "backlight": {
         "format": "{icon}",
         "format-icons": ["", "", "", "", "", "", "", "", ""],
-        "tooltip-format": "Brightness"
+        "tooltip-format": "Brightness: {percent}%"
     },
     "idle_inhibitor": {
         "format": "{icon}",
@@ -38,8 +37,8 @@
             "activated": "",
             "deactivated": ""
         },
-        "tooltip-format-activated": "Activated",
-        "tooltip-format-deactivated": "Deactivated"
+        "tooltip-format-activated": "Idle Inhibitor: On",
+        "tooltip-format-deactivated": "Idle Inhibitor: Off"
     },
     "battery": {
         "states": {
@@ -49,15 +48,15 @@
         },
         "format": "{icon}",
         "format-icons": ["󰂎", "󰁺", "󰁻", "󰁼", "󰁽", "󰁾", "󰁿", "󰂀", "󰂁", "󰂂", "󰁹"],
-        "tooltip-format": "{time} {capacity}%"
+        "tooltip-format": "Battery: {capacity}% ({time} remaining)"
     },
     "bluetooth": {
         "format-on": "󰂯",
         "format-off": "󰂲",
         "format-connected": "󰂱",
 
-        "tooltip-format-off": "Off",
-        "tooltip-format-on": "Disconnected",
+        "tooltip-format-off": "Bluetooth: Off",
+        "tooltip-format-on": "Bluetooth: Disconnected",
         "tooltip-format-connected": "{device_enumerate}",
         "tooltip-format-enumerate-connected": "{device_alias}",
 
@@ -69,10 +68,10 @@
         "format-disconnected": "󰖪",
         "format-icons": ["󰤯", "󰤟", "󰤢", "󰤥", "󰤨"],
 
-        "tooltip-format": "{ifname} ({ipaddr})",
-        "tooltip-format-wifi": "{essid} ({signalStrength}%) · {ipaddr}",
-        "tooltip-format-ethernet": "{ifname} · {ipaddr}",
-        "tooltip-format-disconnected": "Disconnected",
+        "tooltip-format": "Network: {ifname} ({ipaddr})",
+        "tooltip-format-wifi": "WiFi: {essid} ({signalStrength}%) · {ipaddr}",
+        "tooltip-format-ethernet": "Ethernet: {ifname} · {ipaddr}",
+        "tooltip-format-disconnected": "Network: Disconnected",
 
         "on-click": "~/.local/bin/waybar-dropdown impala"
     },
@@ -84,7 +83,7 @@
             "default-muted": ""
         },
 
-        "tooltip-format": "{volume}%",
+        "tooltip-format": "Volume: {volume}%",
 
         "on-click": "~/.local/bin/waybar-dropdown wiremix --tab output",
         "on-click-right":"wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle"
