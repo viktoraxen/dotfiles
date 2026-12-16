@@ -22,7 +22,7 @@
     },
 
     "clock": {
-        "format-alt": "{:%d.%m.%y}",
+        "format-alt": "{:%d %b %Y}",
         "on-click-right":"gnome-calendar",
         "on-click-middle":"gnome-clocks"
     },
