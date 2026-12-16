@@ -1,0 +1,93 @@
+* {
+    bg:          #23232c;
+    input-bg:    #272730;
+    sel-bg:      #2d4f67;
+    fg:          #dcd7ba;
+    dim-fg:      #938AA9;
+
+    background-color: @bg;
+    text-color:       @fg;
+
+    border-radius: 0;
+    border:        0;
+    margin:        0;
+    padding:       0;
+    spacing:       0;
+}
+
+window {
+    width:            80ch;
+    border:           0;
+    padding:          0;
+    background-color: @bg;
+}
+
+mainbox {
+    padding:          0;
+    spacing:          0;
+    background-color: @bg;
+    children:         [ inputbar, listview ];
+}
+
+inputbar {
+    background-color: @input-bg;
+    border-color:     @input-bg;
+    border:           1.5em 1.5ch;
+    padding:          0;
+    spacing:          1ch;
+    children:         [ prompt, entry ];
+}
+
+prompt {
+    background-color: @input-bg;
+    text-color:       @dim-fg;
+}
+
+entry {
+    background-color: @input-bg;
+    text-color:       @fg;
+    placeholder:      "";
+    placeholder-color: @dim-fg;
+}
+
+listview {
+    lines:            10;
+    spacing:          0;
+    padding:          0;
+    border:           0;
+    fixed-height:     true;
+    scrollbar:        false;
+    border-style:     none;
+    background-color: @bg;
+}
+
+element {
+    padding:          0.3em 1ch;
+    spacing:          0.5ch;
+    background-color: @bg;
+    text-color:       @fg;
+}
+
+element normal.normal,
+element alternate.normal,
+element normal.urgent,
+element alternate.urgent,
+element normal.active,
+element alternate.active {
+    background-color: @bg;
+    text-color:       @fg;
+}
+
+element selected.normal,
+element selected.urgent,
+element selected.active {
+    background-color: @sel-bg;
+    text-color:       @fg;
+}
+
+element-text {
+    background-color: transparent;
+    text-color:       inherit;
+    highlight:        none;
+    vertical-align:   0.5;
+}
