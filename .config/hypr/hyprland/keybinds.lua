@@ -2,13 +2,9 @@ local gl = require("hyprland.globals")
 local sup = "SUPER"
 
 -- Example binds, see https://wiki.hypr.land/configuring/core/binds/ for more
+--hl.bind( sup .. " + M", hl.dsp.exec_cmd("command -v hyprshutdown >/dev/null 2>&1 && hyprshutdown || hyprctl dispatch 'hl.dsp.exit()'"))
 hl.bind(sup .. " + Q", hl.dsp.exec_cmd(gl.terminal))
-local closeWindowBind = hl.bind(sup .. " + C", hl.dsp.window.close())
--- closeWindowBind:set_enabled(false)
-hl.bind(
-  sup .. " + M",
-  hl.dsp.exec_cmd("command -v hyprshutdown >/dev/null 2>&1 && hyprshutdown || hyprctl dispatch 'hl.dsp.exit()'")
-)
+hl.bind(sup .. " + C", hl.dsp.window.close())
 hl.bind(sup .. " + E", hl.dsp.exec_cmd(gl.fileManager))
 hl.bind(sup .. " + V", hl.dsp.window.float({ action = "toggle" }))
 hl.bind(sup .. " + R", hl.dsp.exec_cmd(gl.menu))
