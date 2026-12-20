@@ -1,6 +1,6 @@
 {
     "layer": "top",
-    "height": 30,
+    "height": 25,
     "spacing": 20,
     "output":"eDP-1",
 
@@ -16,21 +16,31 @@
     ],
 
     "hyprland/workspaces": {
-        "all-outputs": true,
-        "format": "{icon}",
-        "on-click":"activate"
+        "format": "{windows}",
+        "format-window-separator": "  ",
+        "window-rewrite-default": "",
+        "window-rewrite": {
+            "class<firefox>": "",
+            "class<firefox> title<.*github.*>": "",
+            "title<.*youtube.*>": "",
+            "class<kitty>": "",
+            "class<thunar>": "󰝰",
+            "class<spotify>": "",
+            "class<wiremix|bluetui|impala>": ""
+        },
+        "tooltip": false
+    },
+    "clock": {
+        "format-alt": "{:%H:%M %d %b %Y}",
+        "tooltip": false
     },
 
-    "clock": {
-        "format-alt": "{:%d %b %Y}",
-        "on-click-right":"gnome-calendar",
-        "on-click-middle":"gnome-clocks"
-    },
     "backlight": {
         "format": "{icon}",
         "format-icons": ["", "", "", "", "", "", "", "", ""],
         "tooltip-format": "Brightness: {percent}%"
     },
+
     "idle_inhibitor": {
         "format": "{icon}",
         "format-icons": {
@@ -40,6 +50,7 @@
         "tooltip-format-activated": "Idle Inhibitor: On",
         "tooltip-format-deactivated": "Idle Inhibitor: Off"
     },
+
     "battery": {
         "states": {
             "good": 80,
@@ -50,6 +61,7 @@
         "format-icons": ["󰂎", "󰁺", "󰁻", "󰁼", "󰁽", "󰁾", "󰁿", "󰂀", "󰂁", "󰂂", "󰁹"],
         "tooltip-format": "Battery: {capacity}% ({time} remaining)"
     },
+
     "bluetooth": {
         "format-on": "󰂯",
         "format-off": "󰂲",
@@ -62,6 +74,7 @@
 
         "on-click": "~/.local/bin/waybar-dropdown bluetui"
     },
+
     "network": {
         "format-wifi": "{icon}",
         "format-ethernet": "",
@@ -75,6 +88,7 @@
 
         "on-click": "~/.local/bin/waybar-dropdown impala"
     },
+
     "pulseaudio": {
         "format": "{icon}",
         "format-icons": {
