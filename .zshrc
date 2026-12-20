@@ -59,3 +59,4 @@ export NVM_DIR="$HOME/.nvm"
 eval "$(zoxide init zsh)"
 
 export SUDO_EDITOR=nvim
+export EDITOR=nvim
