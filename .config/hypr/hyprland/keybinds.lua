@@ -3,14 +3,15 @@ local sup = "SUPER"
 
 -- Example binds, see https://wiki.hypr.land/configuring/core/binds/ for more
 --hl.bind( sup .. " + M", hl.dsp.exec_cmd("command -v hyprshutdown >/dev/null 2>&1 && hyprshutdown || hyprctl dispatch 'hl.dsp.exit()'"))
-hl.bind(sup .. " + Q", hl.dsp.exec_cmd(gl.terminal))
+hl.bind(sup .. " + B", hl.dsp.exec_cmd(gl.browser))
 hl.bind(sup .. " + C", hl.dsp.window.close())
 hl.bind(sup .. " + E", hl.dsp.exec_cmd(gl.fileManager))
-hl.bind(sup .. " + V", hl.dsp.window.float({ action = "toggle" }))
-hl.bind(sup .. " + R", hl.dsp.exec_cmd(gl.menu))
-hl.bind(sup .. " + P", hl.dsp.window.pseudo())
 hl.bind(sup .. " + J", hl.dsp.layout("togglesplit")) -- dwindle only
 hl.bind(sup .. " + L", hl.dsp.exec_cmd(gl.lock))
+hl.bind(sup .. " + P", hl.dsp.window.pseudo())
+hl.bind(sup .. " + Q", hl.dsp.exec_cmd(gl.terminal))
+hl.bind(sup .. " + R", hl.dsp.exec_cmd(gl.menu))
+hl.bind(sup .. " + V", hl.dsp.window.float({ action = "toggle" }))
 
 -- Move focus with mainMod + arrow keys
 hl.bind(sup .. " + left", hl.dsp.focus({ direction = "left" }))
